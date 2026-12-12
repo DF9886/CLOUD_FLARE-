@@ -1,0 +1,10 @@
+name = "houndlerii"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "BOTS"
+id = "edf18e66365b67adc2dfec0c4e5937ba"
+
+[ai]
+binding = "AI"
